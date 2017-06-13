@@ -5,10 +5,9 @@
 
 
 ## 要件
-* Movable Type Pro 6.3.3 以上
+* Movable Type Pro 6.3.2 以上
 
 ## 外部コンポーネント
-* Bootstrap 3 (from [maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css](https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css))
 * Font Awesome (from [maxcdn.bootstrapcdn.com/font-awesome/4.1.0/css/font-awesome.min.css](https://maxcdn.bootstrapcdn.com/font-awesome/4.1.0/css/font-awesome.min.css))
 
 ## インストール
