@@ -43,7 +43,3 @@
 * Facebook の Page Plugin：Facebookのページプラグインを表示させる場合はここにコードを貼り付けます。
 
 
-## ウェブページやブログ記事について
-* 本テーマはhtml、cssのフレームワークとして、Bootstrap3を採用しています。
-* Bootstrap3のルールに従ってマークアップするだけで、複雑なレイアウトも実現可能です。
-* 詳しくは http://getbootstrap.com/ をご確認下さい。
