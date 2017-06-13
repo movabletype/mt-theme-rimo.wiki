@@ -1,6 +1,6 @@
-# Movable Type テーマ `REMO`
+# Movable Type テーマ `RIMO`
 
-`REMO` テーマは、簡単にメディアサイトを作れるテーマです。
+`RIMO` テーマは、簡単にメディアサイトを作れるテーマです。
 
 
 
@@ -15,7 +15,7 @@
 
 1. テーマが含まれるアーカイブファイルをダウンロードし、解凍します。
 1. 解凍したファイルに含まれている `mt-theme-RIMO/themes/RIMO` ディレクトリを Movable Type のテーマディレクトリ（通常は /MT_HOME/themes） にまるごとコピーします。
-1. ウェブサイトまたは、ブログにテーマを適用するか、新しいウェブサイトやブログを `Simple Corporate` テーマを使用して作成します。
+1. ウェブサイトまたは、ブログにテーマを適用するか、新しいウェブサイトやブログを `RIMO` テーマを使用して作成します。
 
 ## ライセンス
 
@@ -29,4 +29,4 @@ The MIT License (MIT)
 
 `Simple Corporate` テーマは、シックス・アパートが著作権を保有します。
 
-Copyright 2016 Six Apart, Ltd.
+Copyright 2017 Six Apart, Ltd.
