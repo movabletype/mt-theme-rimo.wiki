@@ -26,6 +26,6 @@ The MIT License (MIT)
 
 ## Copyright
 
-`Simple Corporate` テーマは、シックス・アパートが著作権を保有します。
+`RIMO` テーマは、シックス・アパートが著作権を保有します。
 
 Copyright 2017 Six Apart, Ltd.
