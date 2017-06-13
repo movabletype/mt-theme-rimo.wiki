@@ -8,7 +8,7 @@
 * Movable Type Pro 6.3.2 以上
 
 ## 外部コンポーネント
-* Font Awesome (from [maxcdn.bootstrapcdn.com/font-awesome/4.1.0/css/font-awesome.min.css](https://maxcdn.bootstrapcdn.com/font-awesome/4.1.0/css/font-awesome.min.css))
+* Font Awesome (from [maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css](https://maxcdn.bootstrapcdn.com/font-awesome/4.1.0/css/font-awesome.min.css))
 
 ## インストール
 
