@@ -22,6 +22,7 @@ meta keywordsは`共通変数` テンプレートの `meta_keywords` 変数で�
 
 ### メインカラーとサブカラーを設定する
 リンク色やカテゴリの背景色などを `共通変数` テンプレートで設定することができます。
+webセーフカラーを入力してください。
 
 1. ページ上部のナビゲージョンから ブログ を選択する
 1. サイドメニューから [デザイン] - [テンプレート] を選択する
@@ -29,5 +30,11 @@ meta keywordsは`共通変数` テンプレートの `meta_keywords` 変数で�
 1. main_color 変数、sub_color 変数を書き換える
 1. [変更を保存]ボタンをクリックする
 1. 再構築する
+
+```HTML
+<mt:Ignore>本テーマで利用している色（メインカラー・サブカラー）です。</mt:Ignore>
+<mt:SetVarBlock name="main_color">#004B9A</mt:SetVarBlock>
+<mt:SetVarBlock name="sub_color">#0076BF</mt:SetVarBlock>
+```
 
 #### メインカラーを設定する
