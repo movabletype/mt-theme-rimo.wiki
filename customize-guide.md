@@ -12,3 +12,10 @@ meta keywordsは`共通変数` テンプレートの `meta_keywords` 変数で�
 1. meta_keywords 変数を書き換える
 1. [変更を保存]ボタンをクリックする
 1. 再構築する
+
+```HTML
+<mt:Ignore>共通の meta キーワードを入力してください。</mt:Ignore>
+<mt:SetVarBlock name="meta_keywords">movable type,mt,テーマ,theme</mt:SetVarBlock>
+```
+
+テンプレートごとに変更する場合は、各テンプレートに記述されている meta keywords を変更してください。
