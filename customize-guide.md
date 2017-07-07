@@ -107,13 +107,22 @@ Facebook の AppID を設定すれば、Open Graph が利用できるように�
 <mt:SetVarBlock name="twitter_via"></mt:SetVarBlock>
 ```
 
-### 記事に表示されるソーシャルボタンの種類を設定する
-ソーシャルボタンの表示・非表示を `共通変数` テンプレートで個別に設定することができます。
-表示したいボタンは変数を1に設定してください。
+### ソーシャルボタンの表示を設定する
+個別ページに表示されるソーシャルボタンの表示・非表示を指定できます。
 
 1. ページ上部のナビゲージョンから ブログ を選択する
 1. サイドメニューから [デザイン] - [テンプレート] を選択する
-1. [共通変数] テンプレートモジュールを編集する
-1. fb_app_id 変数、twitter_via 変数を入力する
+1. [テーマ設定] テンプレートモジュールを編集する
+1. 「social_button」から始まる変数のうち、表示したいボタンを `1` にし、表示したくないボタンは `0` にする
 1. [変更を保存]ボタンをクリックする
 1. 再構築する
+
+```HTML
+<mt:Ignore>ソーシャルボタン: 表示する場合は 1 を、表示しない場合は 0 を指定してください。</mt:Ignore>
+<mt:SetVarBlock name="social_button_facebook">1</mt:SetVarBlock>
+<mt:SetVarBlock name="social_button_twitter">1</mt:SetVarBlock>
+<mt:SetVarBlock name="social_button_google">1</mt:SetVarBlock>
+<mt:SetVarBlock name="social_button_hatena">1</mt:SetVarBlock>
+<mt:SetVarBlock name="social_button_pocket">1</mt:SetVarBlock>
+<mt:SetVarBlock name="social_button_line">1</mt:SetVarBlock>
+```
