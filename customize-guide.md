@@ -55,3 +55,5 @@ webセーフカラーを入力してください。
 <mt:Ignore>Google カスタム検索 IDを入力してください。</mt:Ignore>
 <mt:SetVarBlock name="google_search"></mt:SetVarBlock>
 ```
+
+![rimo-image01](https://user-images.githubusercontent.com/8991793/27954625-c5a53e32-634b-11e7-8478-0a8d974aa6a3.png)
