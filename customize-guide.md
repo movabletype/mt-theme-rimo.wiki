@@ -50,3 +50,8 @@ webセーフカラーを入力してください。
 1. google_search 変数にカスタム検索のIDを入力する
 1. [変更を保存]ボタンをクリックする
 1. 再構築する
+
+```HTML
+<mt:Ignore>Google カスタム検索 IDを入力してください。</mt:Ignore>
+<mt:SetVarBlock name="google_search"></mt:SetVarBlock>
+```
