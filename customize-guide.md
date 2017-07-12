@@ -205,6 +205,10 @@ Rimo はog:imageに任意の画像を設定することができます。ブロ�
         - ベースネーム: twitter_account
         - テンプレートタグ: CFUserTwitterAccount
 1. ユーザー情報の編集画面を開くと、「Facebook アカウント」と「Twitter アカウント」という項目が追加されているので、アカウントIDを入力します。
-1. 「記事」テンプレートを編集し、106行目にある `<ul class="entry-author-buttons">`ブロックの最下段、「ウェブサイト」用の位アイコンのの下の行に`<mt:If tag="CFUserFacebookAccount"><li><a href="<a href="//facebook.com/<mt:CFUserFacebookAccount>">"><img src="<$mt:BlogURL$>[facebookのアイコン画像]" alt="facebook" title="facebook"></a></li></mt:If>`と`<mt:If tag="CFUserTwitterAccount"><li><a href="<a href="//facebook.com/<mt:CFUserTwitterAccount>">"><img src="<$mt:BlogURL$>[twitterのアイコン画像]" alt="twitter" title="twitter"></a></li></mt:If>`を追加します。
-1. 「投稿者別記事リスト」テンプレートも同様に、72行目にある `<ul class="entry-author-buttons">` のブロックに上記内容を記述します。
+1. 「記事」テンプレートを編集し、106行目にある `<ul class="entry-author-buttons">`ブロックの最下段、「ウェブサイト」用のアイコンの下の行に以下の内容を追加します。「投稿者別記事リスト」テンプレートも同様に、72行目にある `<ul class="entry-author-buttons">` のブロックに以下の内容を追加します。
 1. 記事とユーザーアーカイブを再構築します。
+
+````html
+<mt:If tag="CFUserFacebookAccount"><li><a href="<a href="//facebook.com/<mt:CFUserFacebookAccount>">"><img src="<$mt:BlogURL$>[facebookのアイコン画像]" alt="facebook" title="facebook"></a></li></mt:If>
+<mt:If tag="CFUserTwitterAccount"><li><a href="<a href="//twitter.com/<mt:CFUserTwitterAccount>">"><img src="<$mt:BlogURL$>[twitterのアイコン画像]" alt="twitter" title="twitter"></a></li></mt:If>
+````
