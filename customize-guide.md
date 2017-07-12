@@ -175,7 +175,7 @@ Rimo はog:imageに任意の画像を設定することができます。ブロ�
 初期状態の Rimo では、ユーザーのプロフィールを表示するブロックには何も記述されていません。
 ユーザーのプロフィール情報を表示するには、いくつかの手順を行う必要があります。
 
-1. 管理画面上部メニューより 「システム」-「カスタムフィールド」-「新規」と辿り、新しいカスタムフィールドの作成を行います。
+1. 管理画面上部メニューより 「システム」-「カスタムフィールド」-「新規」と辿り、新しいカスタムフィールドを作成します。
     - システムオブジェクト: ユーザー
     - 名前: ユーザープロフィール
     - 種類: テキスト（複数行）
@@ -184,4 +184,27 @@ Rimo はog:imageに任意の画像を設定することができます。ブロ�
 1. ユーザー情報の編集画面を開くと、「ユーザープロフィール」という項目が追加されているので、プロフィールを入力します。
 1. 「記事」テンプレートを編集し、106行目にある `<div class="profile">`の下の行に`<mt:CFUserProfile encode_html="1">`を追加します。
 1. 「投稿者別記事リスト」テンプレートも同様に、58行目にある `<p class="title">プロフィール</p>` を `<p class="title"><mt:CFUserProfile encode_html="1"></p>` に変更します。
+1. 記事とユーザーアーカイブを再構築します。
+
+## ユーザープロフィールに Facebook と Twitter のリンクを表示する
+ユーザープロフィールブロックの右上に Facebook と Twitter のリンクを表示していましょう
+
+1. アイコン画像を用意する。画像は、縦x横 30x30 で表示すると他のアイコンとサイズが合います。
+1. アイコン画像を Movable Type にアイテムとしてアップロードする。
+1. 管理画面上部メニューより 「システム」-「カスタムフィールド」-「新規」と辿り、新しいカスタムフィールドを作成します。
+    - Facebook アカウント用
+        - システムオブジェクト: ユーザー
+        - 名前: Facebook アカウント
+        - 種類: テキスト
+        - ベースネーム: facebook_account
+        - テンプレートタグ: CFUserFacebookAccount
+    - Tweitter アカウント用
+        - システムオブジェクト: ユーザー
+        - 名前: Twitter アカウント
+        - 種類: テキスト
+        - ベースネーム: twitter_account
+        - テンプレートタグ: CFUserTwitterAccount
+1. ユーザー情報の編集画面を開くと、「Facebook アカウント」と「Twitter アカウント」という項目が追加されているので、アカウントIDを入力します。
+1. 「記事」テンプレートを編集し、106行目にある `<ul class="entry-author-buttons">`ブロックの最下段、「ウェブサイト」用の位アイコンのの下の行に`<mt:If tag="CFUserFacebookAccount"><li><a href="<a href="//facebook.com/<mt:CFUserFacebookAccount>">"><img src="<$mt:BlogURL$>[facebookのアイコン画像]" alt="facebook" title="facebook"></a></li></mt:If>`と`<mt:If tag="CFUserTwitterAccount"><li><a href="<a href="//facebook.com/<mt:CFUserTwitterAccount>">"><img src="<$mt:BlogURL$>[twitterのアイコン画像]" alt="twitter" title="twitter"></a></li></mt:If>`を追加します。
+1. 「投稿者別記事リスト」テンプレートも同様に、72行目にある `<ul class="entry-author-buttons">` のブロックに上記内容を記述します。
 1. 記事とユーザーアーカイブを再構築します。
