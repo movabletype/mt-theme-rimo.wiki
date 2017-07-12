@@ -183,7 +183,7 @@ Rimo はog:imageに任意の画像を設定することができます。ブロ�
     - テンプレートタグ: CFUserProfile
 1. ユーザー情報の編集画面を開くと、「ユーザープロフィール」という項目が追加されているので、プロフィールを入力します。
 1. 「記事」テンプレートを編集し、106行目にある `<div class="profile">`の下の行に`<mt:CFUserProfile encode_html="1">`を追加します。
-1. 「投稿者別記事リスト」テンプレートも同様に、58行目にある `<p class="title">プロフィール</p>` を `<p class="title"><mt:CFUserProfile encode_html="1"></p>` に変更します。
+1. 「投稿者別記事リスト」テンプレートも同様に、67行目にある `<div class="profile">` の下の行に `<mt:CFUserProfile encode_html="1">` に変更します。
 1. 記事とユーザーアーカイブを再構築します。
 
 ## ユーザープロフィールに Facebook と Twitter のリンクを表示する
